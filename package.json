@@ -1,0 +1,15 @@
+{
+  "name": "x402-x401-handshake-demo",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Minimal local demo of the x401 + x402 sequential handshake over HTTP. Wiring real, credential/settlement mocked.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
